@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  redis-stack:
+    image: redis/redis-stack-server:latest
+    container_name: nitd-oracle-redis
+    ports:
+      - "6379:6379"  # Redis port
+      - "8001:8001"  # RedisInsight GUI
+    volumes:
+      - redis_data:/data
+    environment:
+      - REDIS_ARGS="--appendonly yes"
+    restart: unless-stopped
+
+volumes:
+  redis_data:

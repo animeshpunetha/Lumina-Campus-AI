@@ -1,0 +1,14 @@
+[
+  {
+    "query": "What is the minimum CGPA required to retain a hostel room for the next even semester?",
+    "expected_answer": "Populate this with the exact sentence from your hostel rules PDF."
+  },
+  {
+    "query": "List the prerequisite courses for the 5th-semester Digital Signal Processing lab in ECE.",
+    "expected_answer": "Populate this with the exact prerequisite list from your syllabus PDF."
+  },
+  {
+    "query": "What is the official procedure and maximum permitted days for a medical leave out-pass?",
+    "expected_answer": "Populate this with exact policy text from hostel/academic documents."
+  }
+]

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+redis
+numpy
+langchain
+langchain-openai
+langchain-text-splitters
+pypdf

@@ -55,6 +55,24 @@ redis_data/
 # Logs
 *.log
 logs/
+*.out
 
 # Node (if any frontend)
 node_modules/
+
+# Local Python tooling
+.python-version
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Runtime / local state
+.cache/
+tmp/
+temp/
+
+# RAG local content and outputs
+data/docs/
+data/raw/
+data/processed/
+data/eval_results*.json

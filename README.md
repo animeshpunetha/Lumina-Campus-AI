@@ -2,7 +2,7 @@
 
 RAG backend for answering NIT Durgapur academic, hostel, and ECE syllabus queries using Redis Stack + OpenAI + LangChain.
 
-## Implemented (Phase 1)
+## Implemented
 
 - FastAPI backend with `/ask` and `/health`.
 - Semantic cache intercept (pre-warmed + dynamic cache) before LLM.

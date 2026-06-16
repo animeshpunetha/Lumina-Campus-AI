@@ -7,3 +7,8 @@ langchain
 langchain-openai
 langchain-text-splitters
 pypdf
+streamlit
+beautifulsoup4
+faiss-cpu
+sentence-transformers
+langchain-huggingface
